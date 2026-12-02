@@ -13,7 +13,7 @@ sequenceDiagram
     participant User as Client / Web UI
     participant API as FastAPI Engine (app.py)
     participant Prep as Preprocessor (joblib)
-    participant Engine as ONNX Runtime (C++ Engine)
+    participant Engine as ONNX Runtime (C++ Engine) 
 
     Note over API: Startup: Preloads ONNX session & preprocessor into RAM once (Lifespan)
     User->>API: POST /predict {"features": {...}, "threshold": 0.5}
